@@ -790,7 +790,18 @@
 "198112253": "2026-12-05",
 "198223030": "2026-12-05",
 "198213327": "2026-12-05",
-"198206921": "2026-12-05"
+"198206921": "2026-12-05",
+"198231128": "2026-12-05",
+"198231045": "2026-12-05",
+"198230954": "2026-12-05",
+"198225435": "2026-12-05",
+"198224816": "2026-12-05",
+"198226202": "2026-12-05",
+"198226099": "2026-12-05",
+"198233865": "2026-12-05",
+"198225544": "2026-12-05",
+"198228376": "2026-12-05",
+"198228239": "2026-12-05"
 },
 "ujlap": {
 "16442239|iphone|xr||128GB|119": "2026-11-26",
@@ -1006,7 +1017,12 @@
 "16178694|iphone|14||128GB|250": "2026-12-05",
 "16142098|iphone|13|pro|128GB|360": "2026-12-05",
 "19118151|playstation 5||600": "2026-12-05",
-"19844134|playstation 5||850": "2026-12-05"
+"19844134|playstation 5||850": "2026-12-05",
+"16227164|iphone|se||64GB|69": "2026-12-05",
+"16227164|iphone|xs||256GB|79": "2026-12-05",
+"16227164|iphone|13||128GB|219": "2026-12-05",
+"16240170|iphone|17||256GB|780": "2026-12-05",
+"16561883|iphone|14||?|222": "2026-12-05"
 },
 "eladok": {
 "16579931": [
@@ -1501,7 +1517,9 @@
 ],
 "16081234": [
 "196719844",
-"196244633"
+"196244633",
+"198226202",
+"198226099"
 ],
 "16032371": [
 "197161063",
@@ -1672,7 +1690,9 @@
 "198103233",
 "198103113",
 "198167274",
-"198167183"
+"198167183",
+"198228376",
+"198228239"
 ],
 "16065756": [
 "197919645"
@@ -2563,6 +2583,23 @@
 ],
 "16481507": [
 "198213327"
+],
+"16227164": [
+"198231128",
+"198231045",
+"198230954"
+],
+"16240170": [
+"198225435"
+],
+"16561883": [
+"198224816"
+],
+"16208879": [
+"198233865"
+],
+"16210356": [
+"198225544"
 ]
 },
 "referencia": {
@@ -2666,8 +2703,8 @@
 },
 "iphone|14||?": {
 "median": null,
-"n": 0,
-"datum": "2026-11-26"
+"n": 1,
+"datum": "2026-12-05"
 },
 "iphone|se||64GB": {
 "median": 100,
@@ -2882,11 +2919,11 @@
 "datum": "2026-12-04"
 },
 "iphone|13||128GB": {
-"median": 220,
-"also": 200,
+"median": 234,
+"also": 220,
 "felso": 250,
-"n": 18,
-"datum": "2026-12-01"
+"n": 16,
+"datum": "2026-12-05"
 },
 "iphone|17||256GB": {
 "median": 849,
@@ -2929,11 +2966,11 @@
 "datum": "2026-11-28"
 },
 "iphone|xs||256GB": {
-"median": 115,
-"also": 109,
+"median": 112,
+"also": 89,
 "felso": 125,
-"n": 9,
-"datum": "2026-11-29"
+"n": 10,
+"datum": "2026-12-05"
 },
 "playstation 5|slim": {
 "median": 714,
@@ -3706,6 +3743,80 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-05 15:14"
+},
+{
+"termek": "iPhone SE 64GB",
+"cim": "iPhone SE 64 GB",
+"url": "https://mobil.bazos.sk/inzerat/198231128/iphone-se-64-gb.php",
+"ar": 69,
+"median": 100,
+"n": 42,
+"kedvezmeny": 31,
+"haszon": 31,
+"hely": "Levice 937 01",
+"datum": "2026-12-05",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2026-12-05 22:57"
+},
+{
+"termek": "iPhone XS 256GB",
+"cim": "iPhone Xs 256 GB",
+"url": "https://mobil.bazos.sk/inzerat/198231045/iphone-xs-256-gb.php",
+"ar": 79,
+"median": 112,
+"n": 10,
+"kedvezmeny": 29,
+"haszon": 33,
+"hely": "Levice 937 01",
+"datum": "2026-12-05",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2026-12-05 22:57"
+},
+{
+"termek": "iPhone 13 128GB",
+"cim": "iPhone 13 128 GB",
+"url": "https://mobil.bazos.sk/inzerat/198230954/iphone-13-128-gb.php",
+"ar": 219,
+"median": 234,
+"n": 16,
+"kedvezmeny": 6,
+"haszon": 15,
+"hely": "Levice 937 01",
+"datum": "2026-12-05",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-05 22:57"
+},
+{
+"termek": "iPhone 17 256GB",
+"cim": "Predám iPhone 17 mist blue 256GB",
+"url": "https://mobil.bazos.sk/inzerat/198225435/predam-iphone-17-mist-blue-256gb.php",
+"ar": 780,
+"median": 849,
+"n": 11,
+"kedvezmeny": 8,
+"haszon": 69,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-05",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-05 22:57"
 }
 ],
 "arazatlan": [
@@ -3771,11 +3882,20 @@
 "hely": "Komárno 945 05",
 "mikor": "2026-12-05 15:14",
 "ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "iPhone 14",
+"cim": "Predám Apple Iphone 14",
+"url": "https://mobil.bazos.sk/inzerat/198224816/predam-iphone-14.php",
+"ar": 222,
+"hely": "Nové Zámky 940 02",
+"mikor": "2026-12-05 22:57",
+"ok": "kevés összehasonlító hirdetés (1 db)"
 }
 ],
-"utolso_jelentes": "2026-12-04",
+"utolso_jelentes": "2026-12-05",
 "stat": {
-"futas": 1,
-"uj": 9
+"futas": 0,
+"uj": 0
 }
 }
