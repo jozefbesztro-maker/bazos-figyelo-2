@@ -1384,7 +1384,14 @@
 "198565480": "2026-12-16",
 "198562932": "2026-12-16",
 "198578487": "2026-12-16",
-"198574290": "2026-12-16"
+"198574290": "2026-12-16",
+"198590146": "2026-12-17",
+"198593803": "2026-12-17",
+"198592204": "2026-12-17",
+"198588912": "2026-12-17",
+"198584035": "2026-12-17",
+"198586533": "2026-12-17",
+"198588828": "2026-12-17"
 },
 "ujlap": {
 "16442239|iphone|xr||128GB|119": "2026-11-26",
@@ -1765,7 +1772,10 @@
 "20451950|iphone|14||128GB|220": "2026-12-16",
 "20273870|airpods|pro 2|70": "2026-12-16",
 "16187541|nintendo switch||210": "2026-12-16",
-"16004902|makita|DSS610|x|80": "2026-12-16"
+"16004902|makita|DSS610|x|80": "2026-12-16",
+"16047133|iphone|14||128GB|270": "2026-12-17",
+"16191148|iphone|17|pro max|?|1050": "2026-12-17",
+"19811020|playstation 5||500": "2026-12-17"
 },
 "eladok": {
 "16579931": [
@@ -1797,7 +1807,8 @@
 "198097044",
 "198096359",
 "198278557",
-"198382260"
+"198382260",
+"198590146"
 ],
 "16567595": [
 "197138234",
@@ -2288,7 +2299,8 @@
 "198577726",
 "198577700",
 "198577679",
-"198576684"
+"198576684",
+"198584035"
 ],
 "16012737": [
 "197935644"
@@ -4329,6 +4341,21 @@
 ],
 "19630192": [
 "198578487"
+],
+"16047133": [
+"198593803"
+],
+"16019878": [
+"198592204"
+],
+"16191148": [
+"198588912"
+],
+"19811020": [
+"198586533"
+],
+"16085680": [
+"198588828"
 ]
 },
 "referencia": {
@@ -4373,13 +4400,6 @@
 "felso": 330,
 "n": 42,
 "datum": "2026-12-14"
-},
-"iphone|14||256GB": {
-"median": 250,
-"also": 250,
-"felso": 269,
-"n": 5,
-"datum": "2026-12-02"
 },
 "iphone|14|pro|128GB": {
 "median": 360,
@@ -4590,13 +4610,6 @@
 "n": 27,
 "datum": "2026-12-14"
 },
-"iphone|16|pro max|1TB": {
-"median": 915,
-"also": 900,
-"felso": 950,
-"n": 6,
-"datum": "2026-12-02"
-},
 "iphone|11||128GB": {
 "median": 139,
 "also": 110,
@@ -4610,13 +4623,6 @@
 "felso": 160,
 "n": 27,
 "datum": "2026-12-10"
-},
-"iphone|16|pro max|512GB": {
-"median": 799,
-"also": 750,
-"felso": 949,
-"n": 17,
-"datum": "2026-12-02"
 },
 "iphone|13|pro|256GB": {
 "median": 320,
@@ -4819,344 +4825,14 @@
 "median": null,
 "n": 0,
 "datum": "2026-12-16"
+},
+"iphone|17|pro max|?": {
+"median": null,
+"n": 1,
+"datum": "2026-12-17"
 }
 },
 "jeloltek": [
-{
-"termek": "iPhone 11 128GB",
-"cim": "Apple iPhone 11 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198526060/apple-iphone-11-128gb.php",
-"ar": 120,
-"median": 139,
-"n": 37,
-"kedvezmeny": 14,
-"haszon": -21,
-"hely": "Nitra 951 17",
-"datum": "2026-12-14",
-"megj": [
-"akku 71%",
-"gyenge akku"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 13 Pro 256GB",
-"cim": "iPhone 13 Pro Silver 256GB",
-"url": "https://mobil.bazos.sk/inzerat/198525556/iphone-13-pro-silver-256gb.php",
-"ar": 250,
-"median": 325,
-"n": 24,
-"kedvezmeny": 23,
-"haszon": 75,
-"hely": "Galanta 925 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 85%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 13 128GB",
-"cim": "iPhone 13 128GB Čierný ✨ | Záruka a 100% Batéria 🔋",
-"url": "https://mobil.bazos.sk/inzerat/198525435/iphone-13-128gb-cierny-zaruka-a-100-bateria.php",
-"ar": 250,
-"median": 225,
-"n": 22,
-"kedvezmeny": -11,
-"haszon": -25,
-"hely": "Galanta 925 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 13 Pro 256GB",
-"cim": "iPhone 13 Pro 256GB Zlatý ✨ | Záruka a 100% Batéria 🔋",
-"url": "https://mobil.bazos.sk/inzerat/198525394/iphone-13-pro-256gb-zlaty-zaruka-a-100-bateria.php",
-"ar": 350,
-"median": 325,
-"n": 24,
-"kedvezmeny": -8,
-"haszon": -25,
-"hely": "Galanta 925 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 14 128GB",
-"cim": "iPhone 14 128GB Biely ✨ | Záruka a 100% Batéria 🔋",
-"url": "https://mobil.bazos.sk/inzerat/198525332/iphone-14-128gb-biely-zaruka-a-100-bateria.php",
-"ar": 300,
-"median": 280,
-"n": 19,
-"kedvezmeny": -7,
-"haszon": -20,
-"hely": "Galanta 925 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 15 128GB",
-"cim": "iPhone 15 128GB Čierný ✨ | Záruka a 100% Batéria 🔋",
-"url": "https://mobil.bazos.sk/inzerat/198525274/iphone-15-128gb-cierny-zaruka-a-100-bateria.php",
-"ar": 420,
-"median": 399,
-"n": 19,
-"kedvezmeny": -5,
-"haszon": -21,
-"hely": "Galanta 925 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 17 Pro 256GB",
-"cim": "🔥 Apple iPhone 17 Pro 256 GB Deep Blue",
-"url": "https://mobil.bazos.sk/inzerat/198524275/apple-iphone-17-pro-256-gb-deep-blue.php",
-"ar": 889,
-"median": 950,
-"n": 19,
-"kedvezmeny": 6,
-"haszon": 61,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-14",
-"megj": [
-"akku 97%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 14 Pro Max 128GB",
-"cim": "Iphone 14 Pro Max",
-"url": "https://mobil.bazos.sk/inzerat/198523939/iphone-14-pro-max.php",
-"ar": 370,
-"median": 400,
-"n": 41,
-"kedvezmeny": 7,
-"haszon": 30,
-"hely": "Galanta 924 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 82%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 16 Pro 128GB",
-"cim": "Iphone 16 pro gold",
-"url": "https://mobil.bazos.sk/inzerat/198520614/iphone-16-pro-gold.php",
-"ar": 680,
-"median": 639,
-"n": 47,
-"kedvezmeny": -6,
-"haszon": -41,
-"hely": "Komárno 946 03",
-"datum": "2026-12-14",
-"megj": [
-"akku 93%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 16 128GB",
-"cim": "Iphone 16 128GB - záruka",
-"url": "https://mobil.bazos.sk/inzerat/198519439/iphone-16-128gb-zaruka.php",
-"ar": 525,
-"median": 540,
-"n": 21,
-"kedvezmeny": 3,
-"haszon": 15,
-"hely": "Dunajská Streda 930 34",
-"datum": "2026-12-14",
-"megj": [
-"akku 92%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone SE 64GB",
-"cim": "Predam IPhone SE 2020 64GB",
-"url": "https://mobil.bazos.sk/inzerat/198518610/predam-iphone-se-2020-64gb.php",
-"ar": 80,
-"median": 99,
-"n": 43,
-"kedvezmeny": 19,
-"haszon": 19,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-14",
-"megj": [
-"akku 84%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 15 Pro 128GB",
-"cim": "iPhone 15 PRO, prírodný titán",
-"url": "https://mobil.bazos.sk/inzerat/198516288/iphone-15-pro-prirodny-titan.php",
-"ar": 500,
-"median": 500,
-"n": 43,
-"kedvezmeny": 0,
-"haszon": 0,
-"hely": "Šaľa 927 01",
-"datum": "2026-12-14",
-"megj": [
-"akku 85%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 13 128GB",
-"cim": "Iphone 13,128gb",
-"url": "https://mobil.bazos.sk/inzerat/198515545/iphone-13128gb.php",
-"ar": 210,
-"median": 225,
-"n": 22,
-"kedvezmeny": 7,
-"haszon": 15,
-"hely": "Komárno 946 13",
-"datum": "2026-12-14",
-"megj": [
-"akku 100%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 15 Pro Max 256GB",
-"cim": "Iphone 15 pro max 256Gb",
-"url": "https://mobil.bazos.sk/inzerat/198510503/iphone-15-pro-max-256gb.php",
-"ar": 630,
-"median": 585,
-"n": 42,
-"kedvezmeny": -8,
-"haszon": -45,
-"hely": "Dunajská Streda 929 01",
-"datum": "2026-12-14",
-"megj": [],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 13 Pro 128GB",
-"cim": "iPhone 13 Pro Sierra Blue 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198499039/iphone-13-pro-sierra-blue-128gb.php",
-"ar": 290,
-"median": 282,
-"n": 42,
-"kedvezmeny": -3,
-"haszon": -8,
-"hely": "Komárno 946 03",
-"datum": "2026-12-14",
-"megj": [
-"akku 83%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "iPhone 15 128GB",
-"cim": "Iphone 15 128GB - Vianoce sa blížia :D",
-"url": "https://mobil.bazos.sk/inzerat/198498051/iphone-15-128gb.php",
-"ar": 440,
-"median": 399,
-"n": 19,
-"kedvezmeny": -10,
-"haszon": -41,
-"hely": "Nitra 952 01",
-"datum": "2026-12-14",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
-{
-"termek": "PlayStation 5",
-"cim": "Predám Sony PlayStation 5 Disc Edition 825 GB + 2 ovládače +",
-"url": "https://elektro.bazos.sk/inzerat/198513433/predam-sony-playstation-5-disc-edition-825-gb-2-ovladace.php",
-"ar": 600,
-"median": 680,
-"n": 7,
-"kedvezmeny": 12,
-"haszon": 80,
-"hely": "Komárno 946 57",
-"datum": "2026-12-14",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-14 23:22"
-},
 {
 "termek": "iPhone 16 Pro 128GB",
 "cim": "Apple iPhone 16 Pro 128GB White Titanium + 4 kryty",
@@ -5532,45 +5208,47 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-16 16:55"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "Apple iPhone 14 128GB Midnight",
+"url": "https://mobil.bazos.sk/inzerat/198593803/apple-iphone-14-128gb-midnight.php",
+"ar": 270,
+"median": 274,
+"n": 26,
+"kedvezmeny": 1,
+"haszon": 4,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-16",
+"megj": [
+"akku 96%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-17 00:00"
+},
+{
+"termek": "PlayStation 5",
+"cim": "Playstation 5 Disc Version 825gb",
+"url": "https://pc.bazos.sk/inzerat/198586533/playstation-5-disc-version-825gb.php",
+"ar": 500,
+"median": 680,
+"n": 7,
+"kedvezmeny": 26,
+"haszon": 180,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-16",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2026-12-17 00:00"
 }
 ],
 "arazatlan": [
-{
-"termek": "iPhone 15 256GB",
-"cim": "iPhone 15 256GB Čierný ✨ | Záruka a 100% Batéria 🔋",
-"url": "https://mobil.bazos.sk/inzerat/198525229/iphone-15-256gb-cierny-zaruka-a-100-bateria.php",
-"ar": 480,
-"hely": "Galanta 925 01",
-"mikor": "2026-12-14 23:22",
-"ok": "kevés összehasonlító hirdetés (4 db)"
-},
-{
-"termek": "iPhone 11 Pro Max",
-"cim": "iPhone 11Pro Max Space Gray",
-"url": "https://mobil.bazos.sk/inzerat/198522140/iphone-11pro-max-space-gray.php",
-"ar": 170,
-"hely": "Nové Zámky 940 02",
-"mikor": "2026-12-14 23:22",
-"ok": "kevés összehasonlító hirdetés (1 db)"
-},
-{
-"termek": "Milwaukee",
-"cim": "Milwaukee chvostová píla",
-"url": "https://dom.bazos.sk/inzerat/198520007/milwaukee-chvostova-pila.php",
-"ar": 179,
-"hely": "Nitra 952 01",
-"mikor": "2026-12-14 23:22",
-"ok": "a típus nem derül ki a címből"
-},
-{
-"termek": "Milwaukee",
-"cim": "Milwaukee baterka 18 v",
-"url": "https://dom.bazos.sk/inzerat/198519805/milwaukee-baterka-18-v.php",
-"ar": 55,
-"hely": "Nitra 952 01",
-"mikor": "2026-12-14 23:22",
-"ok": "a típus nem derül ki a címből"
-},
 {
 "termek": "Makita",
 "cim": "Makita",
@@ -5669,11 +5347,29 @@
 "hely": "Nitra 952 01",
 "mikor": "2026-12-16 16:55",
 "ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "iPhone 17 Pro Max",
+"cim": "📱 Predám iPhone 17 Pro Max Cosmic Orange – 100 % stav 🧡",
+"url": "https://mobil.bazos.sk/inzerat/198588912/predam-iphone-17-pro-max-cosmic-orange-100-stav.php",
+"ar": 1050,
+"hely": "Galanta 925 04",
+"mikor": "2026-12-17 00:00",
+"ok": "kevés összehasonlító hirdetés (1 db)"
+},
+{
+"termek": "Milwaukee",
+"cim": "NOVÁ rozbrusovačka Milwaukee",
+"url": "https://stroje.bazos.sk/inzerat/198588828/nova-rozbrusovacka-milwaukee.php",
+"ar": 190,
+"hely": "Šaľa 927 05",
+"mikor": "2026-12-17 00:00",
+"ok": "a típus nem derül ki a címből"
 }
 ],
 "utolso_jelentes": "2026-12-14",
 "stat": {
-"futas": 2,
-"uj": 23
+"futas": 3,
+"uj": 26
 }
 }
