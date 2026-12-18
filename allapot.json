@@ -1511,7 +1511,11 @@
 "198634308": "2026-12-18",
 "198634297": "2026-12-18",
 "198634244": "2026-12-18",
-"198634200": "2026-12-18"
+"198634200": "2026-12-18",
+"198645476": "2026-12-18",
+"198645463": "2026-12-18",
+"198642809": "2026-12-18",
+"198643857": "2026-12-18"
 },
 "ujlap": {
 "16442239|iphone|xr||128GB|119": "2026-11-26",
@@ -1914,7 +1918,10 @@
 "16750911|iphone|16||128GB|640": "2026-12-18",
 "16377767|dewalt|DCS335|x|110": "2026-12-18",
 "16216654|iphone|15|pro|128GB|500": "2026-12-18",
-"20582319|playstation 5||600": "2026-12-18"
+"20582319|playstation 5||600": "2026-12-18",
+"16047133|iphone|14|pro|256GB|440": "2026-12-18",
+"16047133|iphone|13|pro|256GB|350": "2026-12-18",
+"19552882|iphone|13||128GB|315": "2026-12-18"
 },
 "eladok": {
 "16579931": [
@@ -4562,7 +4569,9 @@
 "198578487"
 ],
 "16047133": [
-"198593803"
+"198593803",
+"198645476",
+"198645463"
 ],
 "16019878": [
 "198592204"
@@ -4675,6 +4684,12 @@
 ],
 "20582319": [
 "198634297"
+],
+"19552882": [
+"198642809"
+],
+"16009058": [
+"198643857"
 ]
 },
 "referencia": {
@@ -4914,11 +4929,11 @@
 "datum": "2026-12-11"
 },
 "iphone|14|pro|256GB": {
-"median": 399,
-"also": 350,
-"felso": 400,
-"n": 27,
-"datum": "2026-12-14"
+"median": 400,
+"also": 389,
+"felso": 429,
+"n": 24,
+"datum": "2026-12-18"
 },
 "iphone|11||128GB": {
 "median": 130,
@@ -5495,6 +5510,66 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-18 17:51"
+},
+{
+"termek": "iPhone 14 Pro 256GB",
+"cim": "iPhone 14 Pro strieborný 256GB",
+"url": "https://mobil.bazos.sk/inzerat/198645476/iphone-14-pro-strieborny-256gb.php",
+"ar": 440,
+"median": 400,
+"n": 24,
+"kedvezmeny": -10,
+"haszon": -40,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-18",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-18 21:54"
+},
+{
+"termek": "iPhone 13 Pro 256GB",
+"cim": "iPhone 13 Pro Space Gray 256GB",
+"url": "https://mobil.bazos.sk/inzerat/198645463/iphone-13-pro-space-gray-256gb.php",
+"ar": 350,
+"median": 320,
+"n": 25,
+"kedvezmeny": -9,
+"haszon": -30,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-18",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-18 21:54"
+},
+{
+"termek": "iPhone 13 128GB",
+"cim": "Apple iPhone 13 128GB Green",
+"url": "https://mobil.bazos.sk/inzerat/198642809/apple-iphone-13-128gb-green.php",
+"ar": 315,
+"median": 230,
+"n": 30,
+"kedvezmeny": -37,
+"haszon": -85,
+"hely": "Šaľa 927 01",
+"datum": "2026-12-18",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-18 21:54"
 }
 ],
 "arazatlan": [
@@ -5544,9 +5619,9 @@
 "ok": "kevés összehasonlító hirdetés (4 db)"
 }
 ],
-"utolso_jelentes": "2026-12-17",
+"utolso_jelentes": "2026-12-18",
 "stat": {
-"futas": 2,
-"uj": 7
+"futas": 0,
+"uj": 0
 }
 }
