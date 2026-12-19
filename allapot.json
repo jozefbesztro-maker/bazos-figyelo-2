@@ -1571,7 +1571,17 @@
 "198664479": "2026-12-19",
 "198662034": "2026-12-19",
 "198662364": "2026-12-19",
-"198662338": "2026-12-19"
+"198662338": "2026-12-19",
+"198667532": "2026-12-19",
+"198670144": "2026-12-19",
+"198670260": "2026-12-19",
+"198666747": "2026-12-19",
+"198669203": "2026-12-19",
+"198666528": "2026-12-19",
+"198555316": "2026-12-19",
+"198665968": "2026-12-19",
+"198665808": "2026-12-19",
+"198666922": "2026-12-19"
 },
 "ujlap": {
 "16442239|iphone|xr||128GB|119": "2026-11-26",
@@ -1888,10 +1898,10 @@
 "16483106|iphone|14||128GB|320": "2026-12-12",
 "16490795|iphone|17||256GB|850": "2026-12-12",
 "16086607|playstation 5|slim|740": "2026-12-12",
-"19448076|playstation 5||700": "2026-12-12",
+"19448076|playstation 5||700": "2026-12-19",
 "20281850|iphone|11||128GB|70": "2026-12-13",
 "20281850|iphone|12|mini|128GB|110": "2026-12-13",
-"16065042|iphone|17|pro max|256GB|1150": "2026-12-13",
+"16065042|iphone|17|pro max|256GB|1150": "2026-12-19",
 "19791710|iphone|17|pro max|256GB|950": "2026-12-13",
 "17198572|airpods||40": "2026-12-13",
 "16519526|airpods|pro 2|70": "2026-12-13",
@@ -3017,7 +3027,9 @@
 "198615126",
 "198615025",
 "198633061",
-"198632958"
+"198632958",
+"198665968",
+"198665808"
 ],
 "16065756": [
 "197919645"
@@ -3527,7 +3539,8 @@
 ],
 "19448076": [
 "198001771",
-"198436122"
+"198436122",
+"198669203"
 ],
 "19436691": [
 "197996255"
@@ -3551,7 +3564,8 @@
 ],
 "16065042": [
 "198016555",
-"198465258"
+"198465258",
+"198670260"
 ],
 "19468596": [
 "198013770"
@@ -4783,7 +4797,8 @@
 "198629787"
 ],
 "16123409": [
-"198638161"
+"198638161",
+"198670144"
 ],
 "18858714": [
 "198634080",
@@ -4823,6 +4838,21 @@
 ],
 "20626992": [
 "198659011"
+],
+"20642827": [
+"198667532"
+],
+"20641494": [
+"198666747"
+],
+"16405963": [
+"198666528"
+],
+"16189858": [
+"198555316"
+],
+"16024372": [
+"198666922"
 ]
 },
 "referencia": {
@@ -5287,122 +5317,6 @@
 },
 "jeloltek": [
 {
-"termek": "iPhone 16 Pro 256GB",
-"cim": "Iphone 16Pro",
-"url": "https://mobil.bazos.sk/inzerat/198615737/iphone-16pro.php",
-"ar": 600,
-"median": 689,
-"n": 17,
-"kedvezmeny": 13,
-"haszon": 89,
-"hely": "Nové Zámky 941 10",
-"datum": "2026-12-17",
-"megj": [
-"akku 88%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 18:20"
-},
-{
-"termek": "iPhone 14 Pro 128GB",
-"cim": "Predam IPhone 14 PRO 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198614842/predam-iphone-14-pro-128gb.php",
-"ar": 400,
-"median": 360,
-"n": 29,
-"kedvezmeny": -11,
-"haszon": -40,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-17",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 18:20"
-},
-{
-"termek": "iPhone 13 128GB",
-"cim": ".’´.98% pôvodná Baterka Predam IPhone 13 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198614790/98-povodna-baterka-predam-iphone-13-128gb.php",
-"ar": 240,
-"median": 230,
-"n": 30,
-"kedvezmeny": -4,
-"haszon": -10,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-17",
-"megj": [
-"akku 98%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 18:20"
-},
-{
-"termek": "iPhone 18 Pro 256GB",
-"cim": "Iphone 18 PRO",
-"url": "https://mobil.bazos.sk/inzerat/198614286/iphone-18-pro.php",
-"ar": 1100,
-"median": 1249,
-"n": 26,
-"kedvezmeny": 12,
-"haszon": 149,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-17",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 18:20"
-},
-{
-"termek": "iPhone SE 128GB",
-"cim": "Iphone SE (2022) Starlight 128 GB - TOP STAV",
-"url": "https://mobil.bazos.sk/inzerat/198613847/iphone-se-2022-starlight-128-gb-top-stav.php",
-"ar": 159,
-"median": 100,
-"n": 18,
-"kedvezmeny": -59,
-"haszon": -59,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-17",
-"megj": [
-"akku 88%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 18:20"
-},
-{
-"termek": "PlayStation 5",
-"cim": "PS5 1TB",
-"url": "https://pc.bazos.sk/inzerat/198613927/ps5-1tb.php",
-"ar": 400,
-"median": 680,
-"n": 7,
-"kedvezmeny": 41,
-"haszon": 280,
-"hely": "Štúrovo 943 01",
-"datum": "2026-12-17",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-17 18:20"
-},
-{
 "termek": "iPhone 16 Pro Max 256GB",
 "cim": "Iphone 16 Pro Max 256 GB",
 "url": "https://mobil.bazos.sk/inzerat/198619580/iphone-16-pro-max-256-gb.php",
@@ -5737,15 +5651,6 @@
 ],
 "arazatlan": [
 {
-"termek": "iPhone 12 Pro",
-"cim": "Predám Iphone 12 PRO",
-"url": "https://mobil.bazos.sk/inzerat/198611647/predam-iphone-12-pro.php",
-"ar": 230,
-"hely": "Nitra 952 01",
-"mikor": "2026-12-17 18:20",
-"ok": "kevés összehasonlító hirdetés (1 db)"
-},
-{
 "termek": "DeWalt DCS335 (szett/ismeretlen)",
 "cim": "Priamočiaro pila DeWalt DCS335",
 "url": "https://dom.bazos.sk/inzerat/198630694/priamociaro-pila-dewalt-dcs335.php",
@@ -5789,11 +5694,20 @@
 "hely": "Nové Zámky 941 31",
 "mikor": "2026-12-19 11:41",
 "ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "Milwaukee",
+"cim": "Milwaukee M18 razovy 1/2 orechy",
+"url": "https://dom.bazos.sk/inzerat/198666922/milwaukee-m18-razovy-12-orechy.php",
+"ar": 149,
+"hely": "Nitra 952 01",
+"mikor": "2026-12-19 20:21",
+"ok": "a típus nem derül ki a címből"
 }
 ],
-"utolso_jelentes": "2026-12-18",
+"utolso_jelentes": "2026-12-19",
 "stat": {
-"futas": 2,
-"uj": 7
+"futas": 0,
+"uj": 0
 }
 }
