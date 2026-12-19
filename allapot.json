@@ -1581,7 +1581,8 @@
 "198555316": "2026-12-19",
 "198665968": "2026-12-19",
 "198665808": "2026-12-19",
-"198666922": "2026-12-19"
+"198666922": "2026-12-19",
+"198673265": "2026-12-19"
 },
 "ujlap": {
 "16442239|iphone|xr||128GB|119": "2026-11-26",
@@ -1994,7 +1995,8 @@
 "16028184|iphone|14|plus|128GB|269": "2026-12-19",
 "16536170|iphone|16|pro max|256GB|800": "2026-12-19",
 "20628146|iphone|14|pro|128GB|330": "2026-12-19",
-"20626992|iphone|18|pro|256GB|1100": "2026-12-19"
+"20626992|iphone|18|pro|256GB|1100": "2026-12-19",
+"16047133|iphone|13|pro|256GB|330": "2026-12-19"
 },
 "eladok": {
 "16579931": [
@@ -4697,7 +4699,8 @@
 "16047133": [
 "198593803",
 "198645476",
-"198645463"
+"198645463",
+"198673265"
 ],
 "16019878": [
 "198592204"
@@ -5317,67 +5320,6 @@
 },
 "jeloltek": [
 {
-"termek": "iPhone 16 Pro Max 256GB",
-"cim": "Iphone 16 Pro Max 256 GB",
-"url": "https://mobil.bazos.sk/inzerat/198619580/iphone-16-pro-max-256-gb.php",
-"ar": 780,
-"median": 719,
-"n": 42,
-"kedvezmeny": -8,
-"haszon": -61,
-"hely": "Nitra 951 08",
-"datum": "2026-12-17",
-"megj": [
-"akku 94%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 22:24"
-},
-{
-"termek": "iPhone 15 128GB",
-"cim": "IPhone 15 128 GB",
-"url": "https://mobil.bazos.sk/inzerat/198619132/iphone-15-128-gb.php",
-"ar": 420,
-"median": 395,
-"n": 15,
-"kedvezmeny": -6,
-"haszon": -25,
-"hely": "Komárno 945 04",
-"datum": "2026-12-17",
-"megj": [
-"akku 84%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 22:24"
-},
-{
-"termek": "iPhone 11 128GB",
-"cim": "iPhone 11 128GB + záruka",
-"url": "https://mobil.bazos.sk/inzerat/198618603/iphone-11-128gb-zaruka.php",
-"ar": 90,
-"median": 130,
-"n": 38,
-"kedvezmeny": 31,
-"haszon": 0,
-"hely": "Dunajská Streda 929 01",
-"datum": "2026-12-17",
-"megj": [
-"akku 70%",
-"gyenge akku"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-17 22:24"
-},
-{
 "termek": "iPhone 13 128GB",
 "cim": "iPhone 13 128GB (čierny) + kryt a nabíjací kábel",
 "url": "https://mobil.bazos.sk/inzerat/198630954/iphone-13-128gb-cierny-kryt-a-nabijaci-kabel.php",
@@ -5647,6 +5589,26 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-19 16:37"
+},
+{
+"termek": "iPhone 13 Pro 256GB",
+"cim": "iPhone 13 Pro 256GB šedý vo výbornom stave",
+"url": "https://mobil.bazos.sk/inzerat/198673265/iphone-13-pro-256gb-sedy-vo-vybornom-stave.php",
+"ar": 330,
+"median": 320,
+"n": 25,
+"kedvezmeny": -3,
+"haszon": -10,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-19",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-19 23:25"
 }
 ],
 "arazatlan": [
@@ -5707,7 +5669,7 @@
 ],
 "utolso_jelentes": "2026-12-19",
 "stat": {
-"futas": 0,
-"uj": 0
+"futas": 1,
+"uj": 1
 }
 }
