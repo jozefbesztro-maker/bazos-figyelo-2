@@ -5651,13 +5651,6 @@
 "n": 49,
 "datum": "2026-12-13"
 },
-"airpods|3": {
-"median": 60,
-"also": 50,
-"felso": 90,
-"n": 32,
-"datum": "2026-12-09"
-},
 "nintendo switch|oled": {
 "median": 280,
 "also": 220,
@@ -5767,25 +5760,6 @@
 "felso": 399,
 "n": 23,
 "datum": "2026-12-23"
-},
-"iphone|14|plus|256GB": {
-"median": 305,
-"also": 290,
-"felso": 330,
-"n": 8,
-"datum": "2026-12-09"
-},
-"iphone|15|pro max|512GB": {
-"median": 600,
-"also": 560,
-"felso": 630,
-"n": 19,
-"datum": "2026-12-09"
-},
-"makita|HM1502|x": {
-"median": null,
-"n": 2,
-"datum": "2026-12-09"
 },
 "iphone|11||?": {
 "median": null,
@@ -6022,122 +5996,6 @@
 }
 },
 "jeloltek": [
-{
-"termek": "iPhone 15 Pro 128GB",
-"cim": "iPhone 15 pro 128gb Natural Titanium",
-"url": "https://mobil.bazos.sk/inzerat/198735657/iphone-15-pro-128gb.php",
-"ar": 540,
-"median": 499,
-"n": 15,
-"kedvezmeny": -8,
-"haszon": -41,
-"hely": "Šaľa 927 01",
-"datum": "2026-12-21",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
-{
-"termek": "iPhone 17 Pro Max 256GB",
-"cim": "Apple iPhone 17 Pro Max 256GB [batéria 100%]",
-"url": "https://mobil.bazos.sk/inzerat/198733893/apple-iphone-17-pro-max-256gb.php",
-"ar": 890,
-"median": 1049,
-"n": 40,
-"kedvezmeny": 15,
-"haszon": 159,
-"hely": "Galanta 924 01",
-"datum": "2026-12-21",
-"megj": [
-"akku 100%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
-{
-"termek": "iPhone 15 Pro Max 256GB",
-"cim": "iPhone 15 Pro Max 256 GB",
-"url": "https://mobil.bazos.sk/inzerat/198728447/iphone-15-pro-max-256-gb.php",
-"ar": 599,
-"median": 570,
-"n": 39,
-"kedvezmeny": -5,
-"haszon": -29,
-"hely": "Nové Zámky 941 03",
-"datum": "2026-12-21",
-"megj": [
-"akku 85%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
-{
-"termek": "iPhone XR 128GB",
-"cim": "📱 iPhone XR 128GB čierny – batéria 84 %, Dual SIM",
-"url": "https://mobil.bazos.sk/inzerat/198725902/iphone-xr-128gb-cierny-bateria-84-dual-sim.php",
-"ar": 140,
-"median": 130,
-"n": 11,
-"kedvezmeny": -8,
-"haszon": -10,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-21",
-"megj": [
-"akku 84%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
-{
-"termek": "iPhone 13 Mini",
-"cim": "Iphone 13 mini",
-"url": "https://mobil.bazos.sk/inzerat/198725146/iphone-13-mini.php",
-"ar": 200,
-"median": 200,
-"n": 5,
-"kedvezmeny": 0,
-"haszon": 0,
-"hely": "Komárno 946 03",
-"datum": "2026-12-21",
-"megj": [
-"tárhely ismeretlen"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
-{
-"termek": "Nintendo Switch Oled",
-"cim": "Nintendo Switch OLED",
-"url": "https://elektro.bazos.sk/inzerat/198728302/nintendo-switch-oled.php",
-"ar": 300,
-"median": 280,
-"n": 37,
-"kedvezmeny": -7,
-"haszon": -20,
-"hely": "Šaľa 927 05",
-"datum": "2026-12-21",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-21 22:38"
-},
 {
 "termek": "iPhone 12 Pro Max 256GB",
 "cim": "Apple iPhone 12 Pro Max 256 GB – Space Gray",
@@ -6405,33 +6263,6 @@
 ],
 "arazatlan": [
 {
-"termek": "iPhone 12 Mini",
-"cim": "Predám iPhone 12 mini",
-"url": "https://mobil.bazos.sk/inzerat/198729032/predam-iphone-12-mini.php",
-"ar": 130,
-"hely": "Nové Zámky 940 02",
-"mikor": "2026-12-21 22:38",
-"ok": "kevés összehasonlító hirdetés (2 db)"
-},
-{
-"termek": "iPhone 11 256GB",
-"cim": "Iphone 11 256gb",
-"url": "https://mobil.bazos.sk/inzerat/198726547/iphone-11-256gb.php",
-"ar": 149,
-"hely": "Nitra 951 13",
-"mikor": "2026-12-21 22:38",
-"ok": "kevés összehasonlító hirdetés (3 db)"
-},
-{
-"termek": "DeWalt",
-"cim": "Dewalt DCD996P3",
-"url": "https://stroje.bazos.sk/inzerat/198734658/dewalt-dcd996p3.php",
-"ar": 250,
-"hely": "Dunajská Streda 930 28",
-"mikor": "2026-12-21 22:38",
-"ok": "a típus nem derül ki a címből"
-},
-{
 "termek": "iPhone 15",
 "cim": "Iphone 15",
 "url": "https://mobil.bazos.sk/inzerat/198752766/iphone-15.php",
@@ -6470,7 +6301,7 @@
 ],
 "utolso_jelentes": "2026-12-23",
 "stat": {
-"futas": 0,
+"futas": 1,
 "uj": 0
 }
 }
