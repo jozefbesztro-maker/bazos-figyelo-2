@@ -1803,7 +1803,13 @@
 "198864181": "2026-12-27",
 "198863641": "2026-12-27",
 "198865391": "2026-12-27",
-"197060103": "2026-12-27"
+"197060103": "2026-12-27",
+"198874641": "2026-12-27",
+"198873781": "2026-12-27",
+"198873565": "2026-12-27",
+"198872692": "2026-12-27",
+"198870492": "2026-12-27",
+"198874609": "2026-12-27"
 },
 "ujlap": {
 "16367189|iphone|11|pro|64GB|150": "2026-12-04",
@@ -2278,7 +2284,10 @@
 "16047133|iphone|13|pro max|256GB|340": "2026-12-27",
 "18589461|iphone|12|pro|256GB|260": "2026-12-27",
 "16019056|iphone|12||128GB|190": "2026-12-27",
-"16016720|iphone|15|pro|128GB|450": "2026-12-27"
+"16016720|iphone|15|pro|128GB|450": "2026-12-27",
+"16363636|iphone|13||128GB|160": "2026-12-27",
+"20999444|iphone|15|pro|256GB|530": "2026-12-27",
+"16063172|iphone|17|pro|256GB|840": "2026-12-27"
 },
 "eladok": {
 "18541834": [
@@ -3066,7 +3075,8 @@
 "16063172": [
 "197963007",
 "198733893",
-"198797544"
+"198797544",
+"198870492"
 ],
 "19291889": [
 "198296522",
@@ -4148,7 +4158,8 @@
 "16048610": [
 "198303534",
 "198331692",
-"198453944"
+"198453944",
+"198873565"
 ],
 "16428727": [
 "198302695"
@@ -4642,7 +4653,8 @@
 "16363636": [
 "198541089",
 "198675514",
-"198728541"
+"198728541",
+"198874641"
 ],
 "17509843": [
 "198532107"
@@ -5156,7 +5168,8 @@
 ],
 "16148807": [
 "198812597",
-"198812302"
+"198812302",
+"198873781"
 ],
 "16408396": [
 "198811958"
@@ -5434,6 +5447,12 @@
 ],
 "16280658": [
 "197060103"
+],
+"20999444": [
+"198872692"
+],
+"16017147": [
+"198874609"
 ]
 },
 "referencia": {
@@ -5560,11 +5579,11 @@
 "datum": "2026-12-27"
 },
 "iphone|13||128GB": {
-"median": 220,
+"median": 225,
 "also": 200,
-"felso": 240,
+"felso": 249,
 "n": 24,
-"datum": "2026-12-22"
+"datum": "2026-12-27"
 },
 "playstation 5|": {
 "median": null,
@@ -5936,141 +5955,16 @@
 "median": null,
 "n": 0,
 "datum": "2026-12-27"
+},
+"iphone|15|pro|256GB": {
+"median": 530,
+"also": 460,
+"felso": 550,
+"n": 13,
+"datum": "2026-12-27"
 }
 },
 "jeloltek": [
-{
-"termek": "iPhone 18 Pro 256GB",
-"cim": "iPhone 18 pro",
-"url": "https://mobil.bazos.sk/inzerat/198820212/iphone-18-pro.php",
-"ar": 1270,
-"median": 1260,
-"n": 18,
-"kedvezmeny": -1,
-"haszon": -10,
-"hely": "Šaľa 927 01",
-"datum": "2026-12-25",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "iPhone 16 128GB",
-"cim": "Iphone 16",
-"url": "https://mobil.bazos.sk/inzerat/198819432/iphone-16.php",
-"ar": 630,
-"median": 525,
-"n": 18,
-"kedvezmeny": -20,
-"haszon": -105,
-"hely": "Šaľa 927 01",
-"datum": "2026-12-25",
-"megj": [
-"akku 100%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": true,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "iPhone 12 Pro Max 128GB",
-"cim": "IPhone 12 pro max 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198818382/iphone-12-pro-max-128gb.php",
-"ar": 150,
-"median": 259,
-"n": 5,
-"kedvezmeny": 42,
-"haszon": 109,
-"hely": "Štúrovo 943 01",
-"datum": "2026-12-25",
-"megj": [
-"akku 91%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "iPhone 15 128GB",
-"cim": "Iphone 15 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198816107/iphone-15-128gb.php",
-"ar": 400,
-"median": 400,
-"n": 17,
-"kedvezmeny": 0,
-"haszon": 0,
-"hely": "Šaľa 925 72",
-"datum": "2026-12-25",
-"megj": [
-"akku 91%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "iPhone 14 128GB",
-"cim": "Iphone 14 128Gb",
-"url": "https://mobil.bazos.sk/inzerat/198815958/iphone-14-128gb.php",
-"ar": 230,
-"median": 265,
-"n": 20,
-"kedvezmeny": 13,
-"haszon": 35,
-"hely": "Nové Zámky 941 10",
-"datum": "2026-12-25",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "iPhone 17 256GB",
-"cim": "Iphone 17 čierny 256GB",
-"url": "https://mobil.bazos.sk/inzerat/198813980/iphone-17-cierny-256gb.php",
-"ar": 720,
-"median": 744,
-"n": 10,
-"kedvezmeny": 3,
-"haszon": 24,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-25",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
-{
-"termek": "AirPods 3",
-"cim": "Apple AirPods 3rd",
-"url": "https://mobil.bazos.sk/inzerat/198816880/apple-airpods-3rd.php",
-"ar": 50,
-"median": 65,
-"n": 35,
-"kedvezmeny": 23,
-"haszon": 15,
-"hely": "Komárno 945 01",
-"datum": "2026-12-25",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-25 19:41"
-},
 {
 "termek": "iPhone 16 Pro 128GB",
 "cim": "Apple Iphone 16 Pro 128gb",
@@ -6799,27 +6693,70 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-27 18:31"
+},
+{
+"termek": "iPhone 13 128GB",
+"cim": "iPhone 13 128 GB — 160 €, Galanta",
+"url": "https://mobil.bazos.sk/inzerat/198874641/iphone-13-128-gb-160-e-galanta.php",
+"ar": 160,
+"median": 225,
+"n": 24,
+"kedvezmeny": 29,
+"haszon": 65,
+"hely": "Galanta 924 01",
+"datum": "2026-12-27",
+"megj": [
+"akku 87%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2026-12-27 22:34"
+},
+{
+"termek": "iPhone 15 Pro 256GB",
+"cim": "Iphone 15 pro 256 GB",
+"url": "https://mobil.bazos.sk/inzerat/198872692/iphone-15-pro.php",
+"ar": 530,
+"median": 530,
+"n": 13,
+"kedvezmeny": 0,
+"haszon": -40,
+"hely": "Galanta 924 01",
+"datum": "2026-12-27",
+"megj": [
+"akku 78%",
+"gyenge akku"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-27 22:34"
+},
+{
+"termek": "iPhone 17 Pro 256GB",
+"cim": "Apple iPhone 17 Pro 256GB",
+"url": "https://mobil.bazos.sk/inzerat/198870492/apple-iphone-17-pro-256gb.php",
+"ar": 840,
+"median": 949,
+"n": 29,
+"kedvezmeny": 11,
+"haszon": 109,
+"hely": "Galanta 924 01",
+"datum": "2026-12-27",
+"megj": [
+"akku 90%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-27 22:34"
 }
 ],
 "arazatlan": [
-{
-"termek": "iPhone 12 Pro Max",
-"cim": "Iphone 12 pro max",
-"url": "https://mobil.bazos.sk/inzerat/198820556/iphone-12-pro-max.php",
-"ar": 300,
-"hely": "Levice 935 61",
-"mikor": "2026-12-25 19:41",
-"ok": "kevés összehasonlító hirdetés (1 db)"
-},
-{
-"termek": "iPhone 16 Pro",
-"cim": "iPhone 16 pro",
-"url": "https://mobil.bazos.sk/inzerat/198816308/iphone-16-pro.php",
-"ar": 630,
-"hely": "Nové Zámky 940 02",
-"mikor": "2026-12-25 19:41",
-"ok": "kevés összehasonlító hirdetés (1 db)"
-},
 {
 "termek": "iPhone 14",
 "cim": "iPhone 14",
@@ -7028,9 +6965,9 @@
 "ok": "kevés összehasonlító hirdetés (0 db)"
 }
 ],
-"utolso_jelentes": "2026-12-26",
+"utolso_jelentes": "2026-12-27",
 "stat": {
-"futas": 3,
-"uj": 24
+"futas": 0,
+"uj": 0
 }
 }
