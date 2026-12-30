@@ -1769,7 +1769,31 @@
 "198948449": "2026-12-30",
 "198947874": "2026-12-30",
 "198946426": "2026-12-30",
-"198937626": "2026-12-30"
+"198937626": "2026-12-30",
+"198958658": "2026-12-30",
+"198958246": "2026-12-30",
+"198958235": "2026-12-30",
+"198958212": "2026-12-30",
+"198958193": "2026-12-30",
+"198958174": "2026-12-30",
+"198958163": "2026-12-30",
+"198958147": "2026-12-30",
+"198958128": "2026-12-30",
+"198958110": "2026-12-30",
+"198958084": "2026-12-30",
+"198957550": "2026-12-30",
+"198957009": "2026-12-30",
+"198955476": "2026-12-30",
+"198955353": "2026-12-30",
+"198955187": "2026-12-30",
+"198954979": "2026-12-30",
+"198954056": "2026-12-30",
+"198952576": "2026-12-30",
+"198006035": "2026-12-30",
+"198952250": "2026-12-30",
+"198959533": "2026-12-30",
+"198953371": "2026-12-30",
+"198959316": "2026-12-30"
 },
 "ujlap": {
 "16367189|iphone|11|pro|64GB|150": "2026-12-04",
@@ -2039,14 +2063,14 @@
 "20273870|airpods|pro 2|70": "2026-12-16",
 "16187541|nintendo switch||210": "2026-12-16",
 "16004902|makita|DSS610|x|80": "2026-12-16",
-"16047133|iphone|14||128GB|270": "2026-12-17",
+"16047133|iphone|14||128GB|270": "2026-12-30",
 "16191148|iphone|17|pro max|?|1050": "2026-12-17",
 "19811020|playstation 5||500": "2026-12-17",
 "16001868|iphone|15|pro|128GB|460": "2026-12-17",
 "16172466|iphone|15||128GB|350": "2026-12-17",
 "16147715|iphone|16|pro|256GB|600": "2026-12-17",
 "16367189|iphone|14|pro|128GB|400": "2026-12-29",
-"16367189|iphone|13||128GB|240": "2026-12-25",
+"16367189|iphone|13||128GB|240": "2026-12-30",
 "16098190|iphone|18|pro|256GB|1100": "2026-12-17",
 "16229250|iphone|se||128GB|159": "2026-12-17",
 "19908391|iphone|12|pro|?|230": "2026-12-17",
@@ -2090,7 +2114,7 @@
 "16566889|iphone|16|pro|256GB|719": "2026-12-21",
 "16047133|iphone|13||256GB|250": "2026-12-21",
 "16047133|iphone|13|pro max|256GB|350": "2026-12-21",
-"16047133|iphone|14||128GB|260": "2026-12-21",
+"16047133|iphone|14||128GB|260": "2026-12-30",
 "16028184|iphone|14||128GB|259": "2026-12-21",
 "16555284|iphone|16|pro max|256GB|650": "2026-12-21",
 "16010496|iphone|11||128GB|120": "2026-12-21",
@@ -2099,7 +2123,7 @@
 "16063172|iphone|17|pro max|256GB|890": "2026-12-21",
 "18589461|iphone|12|mini|?|130": "2026-12-21",
 "20751888|iphone|15|pro max|256GB|599": "2026-12-21",
-"16429603|iphone|11||256GB|149": "2026-12-21",
+"16429603|iphone|11||256GB|149": "2026-12-30",
 "16094294|iphone|xr||128GB|140": "2026-12-21",
 "16177779|iphone|13|mini|?|200": "2026-12-21",
 "20751442|nintendo switch|oled|300": "2026-12-21",
@@ -2240,7 +2264,18 @@
 "16094294|iphone|xr||128GB|100": "2026-12-30",
 "16241610|iphone|13||128GB|200": "2026-12-30",
 "20102582|playstation 5||639": "2026-12-30",
-"16181260|playstation 5||650": "2026-12-30"
+"16181260|playstation 5||650": "2026-12-30",
+"16367189|iphone|16||128GB|430": "2026-12-30",
+"16367189|iphone|14||128GB|250": "2026-12-30",
+"21146389|iphone|12|pro max|128GB|229": "2026-12-30",
+"16047133|iphone|12|pro|128GB|200": "2026-12-30",
+"16047133|iphone|12|pro|128GB|230": "2026-12-30",
+"16047133|iphone|14||128GB|280": "2026-12-30",
+"16003310|iphone|13|pro max|128GB|275": "2026-12-30",
+"16027411|iphone|14|plus|128GB|300": "2026-12-30",
+"16249139|airpods|max|300": "2026-12-30",
+"16309063|nintendo switch||210": "2026-12-30",
+"21138585|nintendo switch||200": "2026-12-30"
 },
 "eladok": {
 "16490795": [
@@ -2965,11 +3000,22 @@
 "198946030",
 "198945965",
 "198945893",
-"198945843"
+"198945843",
+"198958246",
+"198958235",
+"198958212",
+"198958193",
+"198958174",
+"198958163",
+"198958147",
+"198958128",
+"198958110",
+"198958084"
 ],
 "16003310": [
 "198825715",
-"198894956"
+"198894956",
+"198954056"
 ],
 "16298211": [
 "198152301",
@@ -3022,7 +3068,8 @@
 "198394300"
 ],
 "16429603": [
-"198726547"
+"198726547",
+"198958658"
 ],
 "16087042": [
 "198694017"
@@ -4478,7 +4525,12 @@
 "198701534",
 "198823402",
 "198865789",
-"198917591"
+"198917591",
+"198957009",
+"198955476",
+"198955353",
+"198955187",
+"198954979"
 ],
 "16019878": [
 "198592204"
@@ -5314,6 +5366,27 @@
 ],
 "16181260": [
 "198946426"
+],
+"21146389": [
+"198957550"
+],
+"16027411": [
+"198952576"
+],
+"16249139": [
+"198006035"
+],
+"16258622": [
+"198952250"
+],
+"16309063": [
+"198959533"
+],
+"21138585": [
+"198953371"
+],
+"16066472": [
+"198959316"
 ]
 },
 "referencia": {
@@ -5449,9 +5522,9 @@
 "iphone|14|plus|128GB": {
 "median": 300,
 "also": 280,
-"felso": 349,
-"n": 23,
-"datum": "2026-12-19"
+"felso": 330,
+"n": 22,
+"datum": "2026-12-30"
 },
 "iphone|13|mini|128GB": {
 "median": 200,
@@ -5590,8 +5663,8 @@
 },
 "iphone|12|pro|128GB": {
 "median": null,
-"n": 2,
-"datum": "2026-12-20"
+"n": 4,
+"datum": "2026-12-30"
 },
 "iphone|17|e|256GB": {
 "median": 615,
@@ -5696,11 +5769,9 @@
 "datum": "2026-12-25"
 },
 "iphone|12|pro max|128GB": {
-"median": 259,
-"also": 150,
-"felso": 279,
-"n": 5,
-"datum": "2026-12-25"
+"median": null,
+"n": 4,
+"datum": "2026-12-30"
 },
 "iphone|16|pro|?": {
 "median": null,
@@ -5832,180 +5903,16 @@
 "median": null,
 "n": 4,
 "datum": "2026-12-29"
+},
+"airpods|max": {
+"median": 285,
+"also": 200,
+"felso": 310,
+"n": 46,
+"datum": "2026-12-30"
 }
 },
 "jeloltek": [
-{
-"termek": "iPhone 13 128GB",
-"cim": "iPhone 13, Starlight, 128 GB",
-"url": "https://mobil.bazos.sk/inzerat/198895641/iphone-13-starlight-128-gb.php",
-"ar": 200,
-"median": 225,
-"n": 24,
-"kedvezmeny": 11,
-"haszon": -15,
-"hely": "Nitra 952 01",
-"datum": "2026-12-28",
-"megj": [
-"akku 76%",
-"gyenge akku"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 13 Pro Max 128GB",
-"cim": "Predam iphone 13 pro max 128 gb",
-"url": "https://mobil.bazos.sk/inzerat/198894956/predam-iphone-13-pro-max-128-gb.php",
-"ar": 279,
-"median": 340,
-"n": 26,
-"kedvezmeny": 18,
-"haszon": 61,
-"hely": "Dunajská Streda 929 01",
-"datum": "2026-12-28",
-"megj": [
-"akku 82%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 18 Pro Max 512GB",
-"cim": "iPhone 18 pro max 512gb black",
-"url": "https://mobil.bazos.sk/inzerat/198891271/iphone-18-pro-max-512gb-black.php",
-"ar": 1700,
-"median": 1630,
-"n": 15,
-"kedvezmeny": -4,
-"haszon": -70,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-28",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 12 Mini 64GB",
-"cim": "Iphone 12 mini 64GB",
-"url": "https://mobil.bazos.sk/inzerat/198887570/iphone-12-mini-64gb.php",
-"ar": 100,
-"median": 150,
-"n": 26,
-"kedvezmeny": 33,
-"haszon": 50,
-"hely": "Nitra 951 16",
-"datum": "2026-12-28",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 14 128GB",
-"cim": "Iphone 14",
-"url": "https://mobil.bazos.sk/inzerat/198886555/iphone-14.php",
-"ar": 280,
-"median": 265,
-"n": 20,
-"kedvezmeny": -6,
-"haszon": -15,
-"hely": "Nitra 951 15",
-"datum": "2026-12-28",
-"megj": [
-"akku 81%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 17 Pro Max 256GB",
-"cim": "iPhone 17 Pro Max 256GB",
-"url": "https://mobil.bazos.sk/inzerat/198882309/iphone-17-pro-max-256gb.php",
-"ar": 870,
-"median": 1050,
-"n": 35,
-"kedvezmeny": 17,
-"haszon": 180,
-"hely": "Nové Zámky 942 01",
-"datum": "2026-12-28",
-"megj": [
-"akku 92%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 13 128GB",
-"cim": "Iphone 13 128 gb",
-"url": "https://mobil.bazos.sk/inzerat/198880627/iphone-13-128-gb.php",
-"ar": 170,
-"median": 225,
-"n": 24,
-"kedvezmeny": 24,
-"haszon": 55,
-"hely": "Komárno 946 32",
-"datum": "2026-12-28",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "iPhone 18 Pro Max 256GB",
-"cim": "Predám čierny Iphone 18 pro max 256gb",
-"url": "https://mobil.bazos.sk/inzerat/198878021/predam-cierny-iphone-18-pro-max-256gb.php",
-"ar": 1200,
-"median": 1400,
-"n": 25,
-"kedvezmeny": 14,
-"haszon": 200,
-"hely": "Dunajská Streda 929 01",
-"datum": "2026-12-28",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
-{
-"termek": "Nintendo Switch 2",
-"cim": "Nintendo Switch 2",
-"url": "https://pc.bazos.sk/inzerat/197295806/nintendo-switch-2.php",
-"ar": 450,
-"median": 400,
-"n": 16,
-"kedvezmeny": -12,
-"haszon": -50,
-"hely": "Komárno 946 19",
-"datum": "2026-11-08",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-28 15:06"
-},
 {
 "termek": "iPhone 16 128GB",
 "cim": "Apple iPhone 16 – Ultramarine 128gb",
@@ -6621,27 +6528,161 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-30 13:45"
+},
+{
+"termek": "iPhone 16 128GB",
+"cim": "Predam IPhone 16 128GB",
+"url": "https://mobil.bazos.sk/inzerat/198958246/predam-iphone-16-128gb.php",
+"ar": 430,
+"median": 514,
+"n": 22,
+"kedvezmeny": 16,
+"haszon": 84,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-30",
+"megj": [
+"akku 92%"
+],
+"kereskedo": true,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "——-86% Baterka Predam IPhone 14 128GB",
+"url": "https://mobil.bazos.sk/inzerat/198958235/86-baterka-predam-iphone-14-128gb.php",
+"ar": 250,
+"median": 260,
+"n": 17,
+"kedvezmeny": 4,
+"haszon": 10,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-30",
+"megj": [
+"akku 86%"
+],
+"kereskedo": true,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "Apple iPhone 14 fialový 128GB 100% baterka",
+"url": "https://mobil.bazos.sk/inzerat/198955187/apple-iphone-14-fialovy-128gb-100-baterka.php",
+"ar": 280,
+"median": 260,
+"n": 17,
+"kedvezmeny": -8,
+"haszon": -20,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-30",
+"megj": [
+"akku 100%"
+],
+"kereskedo": true,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "iPhone 13 Pro Max 128GB",
+"cim": "Predam iphone13 pro max 128gb",
+"url": "https://mobil.bazos.sk/inzerat/198954056/predam-iphone13-pro-max-128gb.php",
+"ar": 275,
+"median": 340,
+"n": 26,
+"kedvezmeny": 19,
+"haszon": 65,
+"hely": "Dunajská Streda 932 01",
+"datum": "2026-12-30",
+"megj": [
+"akku 81%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "iPhone 14 Plus 128GB",
+"cim": "Iphone 14 Plus",
+"url": "https://mobil.bazos.sk/inzerat/198952576/iphone-14-plus.php",
+"ar": 300,
+"median": 300,
+"n": 22,
+"kedvezmeny": 0,
+"haszon": 0,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-12-30",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "AirPods Max",
+"cim": "Predám Apple AirPods Max - broskyňová farba",
+"url": "https://elektro.bazos.sk/inzerat/198006035/predam-apple-airpods-max-broskynova-farba.php",
+"ar": 300,
+"median": 285,
+"n": 46,
+"kedvezmeny": -5,
+"haszon": -15,
+"hely": "Nové Zámky 940 02",
+"datum": "2026-11-29",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "Nintendo Switch",
+"cim": "Nintendo Switch Fortnite Edition + 4 hry + kryt",
+"url": "https://pc.bazos.sk/inzerat/198959533/nintendo-switch-fortnite-edition-4-hry-kryt.php",
+"ar": 210,
+"median": 199,
+"n": 7,
+"kedvezmeny": -6,
+"haszon": -11,
+"hely": "Komárno 946 03",
+"datum": "2026-12-30",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
+},
+{
+"termek": "Nintendo Switch",
+"cim": "Nintendo Switch 1",
+"url": "https://pc.bazos.sk/inzerat/198953371/nintendo-switch-1.php",
+"ar": 200,
+"median": 199,
+"n": 7,
+"kedvezmeny": -1,
+"haszon": -1,
+"hely": "Nové Zámky 941 06",
+"datum": "2026-12-30",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": true,
+"ajanlat": false,
+"mikor": "2026-12-30 20:56"
 }
 ],
 "arazatlan": [
-{
-"termek": "iPhone 18 Pro Max",
-"cim": "iPhone 18 pro max",
-"url": "https://mobil.bazos.sk/inzerat/198890742/iphone-18-pro-max.php",
-"ar": 1350,
-"hely": "Dunajská Streda 929 01",
-"mikor": "2026-12-28 15:06",
-"ok": "kevés összehasonlító hirdetés (2 db)"
-},
-{
-"termek": "iPhone 16 Pro",
-"cim": "Iphone 16 pro",
-"url": "https://mobil.bazos.sk/inzerat/198880219/iphone-16-pro.php",
-"ar": 700,
-"hely": "Dunajská Streda 929 01",
-"mikor": "2026-12-28 15:06",
-"ok": "kevés összehasonlító hirdetés (1 db)"
-},
 {
 "termek": "iPhone 18 Pro Max",
 "cim": "iPhone 18 pro max",
@@ -6704,11 +6745,47 @@
 "hely": "Dunajská Streda 929 01",
 "mikor": "2026-12-30 13:45",
 "ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "iPhone 12 Pro Max 128GB",
+"cim": "Iphone 12 Pro Max 128 GB",
+"url": "https://mobil.bazos.sk/inzerat/198957550/iphone-12-pro-max-128-gb.php",
+"ar": 229,
+"hely": "Dunajská Streda 930 34",
+"mikor": "2026-12-30 20:56",
+"ok": "kevés összehasonlító hirdetés (4 db)"
+},
+{
+"termek": "iPhone 12 Pro 128GB",
+"cim": "Apple iPhone 12 Product RED 128GB",
+"url": "https://mobil.bazos.sk/inzerat/198957009/apple-iphone-12-product-red-128gb.php",
+"ar": 200,
+"hely": "Nové Zámky 940 02",
+"mikor": "2026-12-30 20:56",
+"ok": "kevés összehasonlító hirdetés (4 db)"
+},
+{
+"termek": "iPhone 12 Pro 128GB",
+"cim": "Apple iPhone 12 Pro 128GB Space Gray",
+"url": "https://mobil.bazos.sk/inzerat/198955353/apple-iphone-12-pro-128gb-space-gray.php",
+"ar": 230,
+"hely": "Nové Zámky 940 02",
+"mikor": "2026-12-30 20:56",
+"ok": "kevés összehasonlító hirdetés (4 db)"
+},
+{
+"termek": "Makita",
+"cim": "Makita",
+"url": "https://stroje.bazos.sk/inzerat/198959316/makita.php",
+"ar": 250,
+"hely": "Galanta 924 01",
+"mikor": "2026-12-30 20:56",
+"ok": "a típus nem derül ki a címből"
 }
 ],
-"utolso_jelentes": "2026-12-29",
+"utolso_jelentes": "2026-12-30",
 "stat": {
-"futas": 1,
-"uj": 4
+"futas": 0,
+"uj": 0
 }
 }
