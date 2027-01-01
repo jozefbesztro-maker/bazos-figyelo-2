@@ -1780,20 +1780,52 @@
 "198977490": "2026-12-31",
 "198975528": "2026-12-31",
 "198975518": "2026-12-31",
-"198982963": "2027-01-01"
+"198982963": "2027-01-01",
+"198994472": "2027-01-01",
+"198994378": "2027-01-01",
+"198994042": "2027-01-01",
+"198993678": "2027-01-01",
+"198993183": "2027-01-01",
+"198993130": "2027-01-01",
+"198993109": "2027-01-01",
+"198993091": "2027-01-01",
+"198993061": "2027-01-01",
+"198993049": "2027-01-01",
+"198993037": "2027-01-01",
+"198993016": "2027-01-01",
+"198992968": "2027-01-01",
+"198992936": "2027-01-01",
+"198992912": "2027-01-01",
+"198992740": "2027-01-01",
+"198992707": "2027-01-01",
+"198992474": "2027-01-01",
+"198991416": "2027-01-01",
+"198988141": "2027-01-01",
+"198987754": "2027-01-01",
+"198986362": "2027-01-01",
+"198986335": "2027-01-01",
+"198993885": "2027-01-01",
+"198993618": "2027-01-01",
+"198989872": "2027-01-01",
+"198989737": "2027-01-01",
+"198983827": "2027-01-01",
+"198985294": "2027-01-01",
+"198076340": "2027-01-01",
+"198075329": "2027-01-01",
+"198075093": "2027-01-01"
 },
 "ujlap": {
 "16367189|iphone|11|pro|64GB|150": "2026-12-04",
 "16367189|iphone|12|mini|64GB|120": "2026-12-08",
 "16367189|iphone|15|pro|128GB|350": "2026-12-04",
 "16367189|iphone|15||128GB|380": "2026-12-11",
-"16367189|iphone|13|pro|128GB|320": "2026-12-31",
+"16367189|iphone|13|pro|128GB|320": "2027-01-01",
 "16367189|iphone|11||64GB|130": "2026-12-12",
 "16367189|iphone|13|pro|128GB|300": "2026-12-28",
 "16028184|iphone|14||128GB|279": "2026-12-09",
-"16367189|iphone|11||64GB|140": "2026-12-31",
-"16367189|iphone|se||64GB|100": "2026-12-31",
-"16367189|iphone|se||64GB|130": "2026-12-31",
+"16367189|iphone|11||64GB|140": "2027-01-01",
+"16367189|iphone|se||64GB|100": "2027-01-01",
+"16367189|iphone|se||64GB|130": "2027-01-01",
 "16367189|iphone|11|pro|256GB|180": "2026-12-03",
 "16367189|iphone|14||128GB|270": "2026-12-30",
 "16028184|iphone|13||128GB|219": "2026-12-16",
@@ -1883,7 +1915,7 @@
 "16914621|iphone|16|pro max|256GB|690": "2026-12-07",
 "19291889|iphone|14||128GB|230": "2026-12-07",
 "16367189|iphone|13|pro max|128GB|330": "2026-12-28",
-"16367189|iphone|xr||64GB|100": "2026-12-31",
+"16367189|iphone|xr||64GB|100": "2027-01-01",
 "19965744|iphone|18|pro max|256GB|1400": "2026-12-07",
 "16555284|iphone|16|pro max|256GB|750": "2026-12-07",
 "16187541|airpods|pro 2|85": "2026-12-07",
@@ -1997,7 +2029,7 @@
 "16252628|iphone|11|pro max|?|170": "2026-12-14",
 "20379259|iphone|16|pro|128GB|680": "2026-12-14",
 "16474482|iphone|16||128GB|525": "2026-12-14",
-"16367189|iphone|se||64GB|80": "2026-12-30",
+"16367189|iphone|se||64GB|80": "2027-01-01",
 "16068016|iphone|15|pro|128GB|500": "2026-12-14",
 "18531835|iphone|13||128GB|210": "2026-12-14",
 "16216654|iphone|15|pro max|256GB|630": "2026-12-14",
@@ -2033,7 +2065,7 @@
 "16001868|iphone|15|pro|128GB|460": "2026-12-17",
 "16172466|iphone|15||128GB|350": "2026-12-17",
 "16147715|iphone|16|pro|256GB|600": "2026-12-17",
-"16367189|iphone|14|pro|128GB|400": "2026-12-31",
+"16367189|iphone|14|pro|128GB|400": "2027-01-01",
 "16367189|iphone|13||128GB|240": "2026-12-30",
 "16098190|iphone|18|pro|256GB|1100": "2026-12-17",
 "16229250|iphone|se||128GB|159": "2026-12-17",
@@ -2059,7 +2091,7 @@
 "16536170|iphone|16|pro max|256GB|800": "2026-12-19",
 "20628146|iphone|14|pro|128GB|330": "2026-12-19",
 "20626992|iphone|18|pro|256GB|1100": "2026-12-19",
-"16047133|iphone|13|pro|256GB|330": "2026-12-19",
+"16047133|iphone|13|pro|256GB|330": "2027-01-01",
 "16003678|iphone|13||128GB|319": "2026-12-20",
 "16110062|iphone|xs|max|256GB|140": "2026-12-20",
 "20662513|playstation 5|slim|1000": "2026-12-20",
@@ -2078,7 +2110,7 @@
 "16566889|iphone|16|pro|256GB|719": "2026-12-21",
 "16047133|iphone|13||256GB|250": "2026-12-21",
 "16047133|iphone|13|pro max|256GB|350": "2026-12-21",
-"16047133|iphone|14||128GB|260": "2026-12-30",
+"16047133|iphone|14||128GB|260": "2027-01-01",
 "16028184|iphone|14||128GB|259": "2026-12-21",
 "16555284|iphone|16|pro max|256GB|650": "2026-12-21",
 "16010496|iphone|11||128GB|120": "2026-12-21",
@@ -2101,7 +2133,7 @@
 "16567595|airpods|pro|160": "2026-12-22",
 "18625651|playstation 5|slim|670": "2026-12-22",
 "16432015|iphone|xr|pro|?|100": "2026-12-23",
-"16367189|iphone|13|mini|128GB|240": "2026-12-31",
+"16367189|iphone|13|mini|128GB|240": "2027-01-01",
 "19743040|iphone|15|pro|128GB|509": "2026-12-23",
 "16567595|airpods||130": "2026-12-23",
 "16567595|airpods|4|100": "2026-12-23",
@@ -2210,7 +2242,7 @@
 "21083637|iphone|13||128GB|150": "2026-12-29",
 "21079665|iphone|14|pro|128GB|350": "2026-12-29",
 "21078221|iphone|13||128GB|199": "2026-12-29",
-"16367189|iphone|14|pro|256GB|370": "2026-12-31",
+"16367189|iphone|14|pro|256GB|370": "2027-01-01",
 "16176685|iphone|16||128GB|350": "2026-12-29",
 "16176685|iphone|13||128GB|160": "2026-12-29",
 "16120324|iphone|13||128GB|220": "2026-12-29",
@@ -2230,7 +2262,7 @@
 "20102582|playstation 5||639": "2026-12-30",
 "16181260|playstation 5||650": "2026-12-30",
 "16367189|iphone|16||128GB|430": "2026-12-30",
-"16367189|iphone|14||128GB|250": "2026-12-31",
+"16367189|iphone|14||128GB|250": "2027-01-01",
 "21146389|iphone|12|pro max|128GB|229": "2026-12-30",
 "16047133|iphone|12|pro|128GB|200": "2026-12-30",
 "16047133|iphone|12|pro|128GB|230": "2026-12-30",
@@ -2251,9 +2283,16 @@
 "16047133|iphone|12||128GB|180": "2026-12-31",
 "16025408|iphone|se||128GB|140": "2026-12-31",
 "16366722|iphone|14|pro|128GB|309": "2026-12-31",
-"16367189|iphone|13|pro max|128GB|340": "2026-12-31",
+"16367189|iphone|13|pro max|128GB|340": "2027-01-01",
 "21180220|iphone|15||128GB|390": "2026-12-31",
-"16055805|iphone|14|pro|256GB|390": "2026-12-31"
+"16055805|iphone|14|pro|256GB|390": "2026-12-31",
+"16123409|iphone|13||128GB|199": "2027-01-01",
+"21206622|iphone|16||128GB|650": "2027-01-01",
+"16582716|iphone|14||128GB|360": "2027-01-01",
+"16213294|iphone|13|pro|128GB|200": "2027-01-01",
+"16305974|iphone|17||256GB|650": "2027-01-01",
+"16498155|iphone|15|pro|256GB|350": "2027-01-01",
+"16086607|playstation 5|slim|670": "2027-01-01"
 },
 "eladok": {
 "16490795": [
@@ -2974,7 +3013,20 @@
 "198978156",
 "198978133",
 "198978109",
-"198978098"
+"198978098",
+"198993183",
+"198993130",
+"198993109",
+"198993091",
+"198993061",
+"198993049",
+"198993037",
+"198993016",
+"198992968",
+"198992936",
+"198992912",
+"198992740",
+"198992707"
 ],
 "16003310": [
 "198825715",
@@ -3042,7 +3094,9 @@
 "198692117",
 "198691917",
 "198889493",
-"198889684"
+"198889684",
+"198994042",
+"198993885"
 ],
 "16008155": [
 "198453060",
@@ -3175,7 +3229,9 @@
 "198899959",
 "198899876",
 "198919691",
-"198919518"
+"198919518",
+"198989872",
+"198989737"
 ],
 "16397665": [
 "198321675",
@@ -3370,7 +3426,9 @@
 "198962395"
 ],
 "19581743": [
-"198574290"
+"198574290",
+"198075329",
+"198075093"
 ],
 "16060327": [
 "197276652"
@@ -3535,7 +3593,8 @@
 ],
 "16086607": [
 "198166919",
-"198440188"
+"198440188",
+"198993618"
 ],
 "16104839": [
 "198160430"
@@ -4425,7 +4484,9 @@
 "198969670",
 "198969627",
 "198969611",
-"198969565"
+"198969565",
+"198986362",
+"198986335"
 ],
 "16019878": [
 "198592204"
@@ -4528,7 +4589,8 @@
 ],
 "16123409": [
 "198638161",
-"198670144"
+"198670144",
+"198994472"
 ],
 "18858714": [
 "198634080",
@@ -5055,7 +5117,8 @@
 "197102158"
 ],
 "16180602": [
-"197061324"
+"197061324",
+"198983827"
 ],
 "16965168": [
 "197865269"
@@ -5247,7 +5310,8 @@
 "198931147"
 ],
 "16498155": [
-"198930193"
+"198930193",
+"198987754"
 ],
 "21094212": [
 "198927368"
@@ -5330,6 +5394,27 @@
 ],
 "16055805": [
 "198975518"
+],
+"21206622": [
+"198994378"
+],
+"16582716": [
+"198993678"
+],
+"16213294": [
+"198992474"
+],
+"16305974": [
+"198991416"
+],
+"16122140": [
+"198988141"
+],
+"21193389": [
+"198985294"
+],
+"16126210": [
+"198076340"
 ]
 },
 "referencia": {
@@ -5355,11 +5440,11 @@
 "datum": "2026-12-31"
 },
 "iphone|13|pro|128GB": {
-"median": 300,
-"also": 280,
-"felso": 350,
-"n": 38,
-"datum": "2026-12-26"
+"median": 294,
+"also": 270,
+"felso": 330,
+"n": 42,
+"datum": "2027-01-01"
 },
 "iphone|14|pro|128GB": {
 "median": 350,
@@ -5383,11 +5468,11 @@
 "datum": "2026-12-29"
 },
 "iphone|16||128GB": {
-"median": 514,
+"median": 530,
 "also": 499,
-"felso": 570,
-"n": 22,
-"datum": "2026-12-27"
+"felso": 589,
+"n": 25,
+"datum": "2027-01-01"
 },
 "iphone|16|pro|256GB": {
 "median": 679,
@@ -5477,11 +5562,11 @@
 "datum": "2026-12-29"
 },
 "playstation 5|slim": {
-"median": 770,
-"also": 690,
-"felso": 900,
-"n": 34,
-"datum": "2026-12-20"
+"median": 700,
+"also": 650,
+"felso": 800,
+"n": 31,
+"datum": "2027-01-01"
 },
 "iphone|17|pro|256GB": {
 "median": 949,
@@ -5664,11 +5749,11 @@
 "datum": "2026-12-24"
 },
 "iphone|17||256GB": {
-"median": 744,
+"median": 769,
 "also": 720,
-"felso": 790,
-"n": 10,
-"datum": "2026-12-25"
+"felso": 849,
+"n": 9,
+"datum": "2027-01-01"
 },
 "iphone|18|pro max|512GB": {
 "median": 1630,
@@ -5827,81 +5912,6 @@
 }
 },
 "jeloltek": [
-{
-"termek": "iPhone XR 128GB",
-"cim": "iPhone XR 128GB čierny, s krabicou a káblom, batéria 78 %",
-"url": "https://mobil.bazos.sk/inzerat/198949331/iphone-xr-128gb-cierny-s-krabicou-a-kablom-bateria-78.php",
-"ar": 100,
-"median": 120,
-"n": 11,
-"kedvezmeny": 17,
-"haszon": -20,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [
-"akku 78%",
-"gyenge akku"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 13:45"
-},
-{
-"termek": "iPhone 13 128GB",
-"cim": "Iphone 13",
-"url": "https://mobil.bazos.sk/inzerat/198947149/iphone-13.php",
-"ar": 200,
-"median": 225,
-"n": 24,
-"kedvezmeny": 11,
-"haszon": 25,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 13:45"
-},
-{
-"termek": "PlayStation 5",
-"cim": "Playstation 5 s mechanikou PS5",
-"url": "https://pc.bazos.sk/inzerat/198947874/playstation-5-s-mechanikou-ps5.php",
-"ar": 639,
-"median": 665,
-"n": 6,
-"kedvezmeny": 4,
-"haszon": 26,
-"hely": "Galanta 924 01",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 13:45"
-},
-{
-"termek": "PlayStation 5",
-"cim": "Playstation 5 +2 ovladace",
-"url": "https://pc.bazos.sk/inzerat/198946426/playstation-5-2-ovladace.php",
-"ar": 650,
-"median": 665,
-"n": 6,
-"kedvezmeny": 2,
-"haszon": 15,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 13:45"
-},
 {
 "termek": "iPhone 16 128GB",
 "cim": "Predam IPhone 16 128GB",
@@ -6247,18 +6257,141 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2026-12-31 21:30"
+},
+{
+"termek": "iPhone 13 128GB",
+"cim": "Apple iPhone 13 Midnight 128GB 100%",
+"url": "https://mobil.bazos.sk/inzerat/198994472/apple-iphone-13-midnight-128gb-100.php",
+"ar": 199,
+"median": 200,
+"n": 33,
+"kedvezmeny": 1,
+"haszon": 1,
+"hely": "Galanta 924 01",
+"datum": "2027-01-01",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 16 128GB",
+"cim": "Apple IPhone 16 128GB black 100% zdravie batérie",
+"url": "https://mobil.bazos.sk/inzerat/198994378/apple-iphone-16-128gb-black-100-zdravie-baterie.php",
+"ar": 650,
+"median": 530,
+"n": 25,
+"kedvezmeny": -23,
+"haszon": -120,
+"hely": "Galanta 925 08",
+"datum": "2027-01-01",
+"megj": [
+"akku 100%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "Iphone 14+Apple watch 5",
+"url": "https://mobil.bazos.sk/inzerat/198993678/iphone-14apple-watch-5.php",
+"ar": 360,
+"median": 260,
+"n": 17,
+"kedvezmeny": -38,
+"haszon": -100,
+"hely": "Komárno 946 55",
+"datum": "2027-01-01",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 13 Pro 128GB",
+"cim": "iPhone 13PRO 128 GB grey",
+"url": "https://mobil.bazos.sk/inzerat/198992474/iphone-13pro-128-gb-grey.php",
+"ar": 200,
+"median": 294,
+"n": 42,
+"kedvezmeny": 32,
+"haszon": 94,
+"hely": "Dunajská Streda 930 10",
+"datum": "2027-01-01",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 17 256GB",
+"cim": "Iphone 17 256GB",
+"url": "https://mobil.bazos.sk/inzerat/198991416/iphone-17-256gb.php",
+"ar": 650,
+"median": 769,
+"n": 9,
+"kedvezmeny": 15,
+"haszon": 119,
+"hely": "Nitra 951 08",
+"datum": "2027-01-01",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 15 Pro 256GB",
+"cim": "iPhone 15 pro 256 GB",
+"url": "https://mobil.bazos.sk/inzerat/198987754/iphone-15-pro-256-gb.php",
+"ar": 350,
+"median": 550,
+"n": 15,
+"kedvezmeny": 36,
+"haszon": 200,
+"hely": "Štúrovo 943 01",
+"datum": "2027-01-01",
+"megj": [
+"akku 81%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2027-01-01 14:34"
+},
+{
+"termek": "PlayStation 5 Slim",
+"cim": "Playstation 5 Slim",
+"url": "https://pc.bazos.sk/inzerat/198993618/playstation-5-slim-1tb.php",
+"ar": 670,
+"median": 700,
+"n": 31,
+"kedvezmeny": 4,
+"haszon": 30,
+"hely": "Šaľa 927 05",
+"datum": "2027-01-01",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 14:34"
 }
 ],
 "arazatlan": [
-{
-"termek": "Milwaukee",
-"cim": "Rýchlonabíjačka Milwaukee M12-18 FC (Rapid Charge)",
-"url": "https://dom.bazos.sk/inzerat/198937626/rychlonabijacka-milwaukee-m12-18-fc-rapid-charge.php",
-"ar": 35,
-"hely": "Dunajská Streda 929 01",
-"mikor": "2026-12-30 13:45",
-"ok": "a típus nem derül ki a címből"
-},
 {
 "termek": "iPhone 12 Pro Max 128GB",
 "cim": "Iphone 12 Pro Max 128 GB",
@@ -6366,11 +6499,38 @@
 "hely": "Nové Zámky 940 02",
 "mikor": "2026-12-31 13:59",
 "ok": "kevés összehasonlító hirdetés (1 db)"
+},
+{
+"termek": "Makita",
+"cim": "Uhlová rezačka makita 4112 HS, píla do betónu + kotúč",
+"url": "https://stroje.bazos.sk/inzerat/198983827/uhlova-rezacka-makita-4112-hs-pila-do-betonu-kotuc.php",
+"ar": 300,
+"hely": "Levice 935 34",
+"mikor": "2027-01-01 14:34",
+"ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "Milwaukee",
+"cim": "Milwaukee okruzna pila aku",
+"url": "https://dom.bazos.sk/inzerat/198075329/milwaukee-okruzna-pila-aku.php",
+"ar": 210,
+"hely": "Nitra 952 01",
+"mikor": "2027-01-01 14:34",
+"ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "Milwaukee",
+"cim": "Milwaukee razovy utahovak aku",
+"url": "https://dom.bazos.sk/inzerat/198075093/milwaukee-razovy-utahovak-aku.php",
+"ar": 140,
+"hely": "Nitra 952 01",
+"mikor": "2027-01-01 14:34",
+"ok": "a típus nem derül ki a címből"
 }
 ],
 "utolso_jelentes": "2026-12-31",
 "stat": {
-"futas": 1,
-"uj": 0
+"futas": 2,
+"uj": 7
 }
 }
