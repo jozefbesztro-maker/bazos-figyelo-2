@@ -1812,7 +1812,15 @@
 "198985294": "2027-01-01",
 "198076340": "2027-01-01",
 "198075329": "2027-01-01",
-"198075093": "2027-01-01"
+"198075093": "2027-01-01",
+"199003871": "2027-01-01",
+"199003798": "2027-01-01",
+"199003126": "2027-01-01",
+"199001962": "2027-01-01",
+"198998974": "2027-01-01",
+"198998951": "2027-01-01",
+"198997536": "2027-01-01",
+"198998761": "2027-01-01"
 },
 "ujlap": {
 "16367189|iphone|11|pro|64GB|150": "2026-12-04",
@@ -2292,7 +2300,11 @@
 "16213294|iphone|13|pro|128GB|200": "2027-01-01",
 "16305974|iphone|17||256GB|650": "2027-01-01",
 "16498155|iphone|15|pro|256GB|350": "2027-01-01",
-"16086607|playstation 5|slim|670": "2027-01-01"
+"16086607|playstation 5|slim|670": "2027-01-01",
+"20534730|iphone|14||128GB|300": "2027-01-01",
+"20534730|iphone|16|pro|256GB|415": "2027-01-01",
+"16528130|iphone|12|pro|128GB|160": "2027-01-01",
+"17565754|iphone|14||128GB|250": "2027-01-01"
 },
 "eladok": {
 "16490795": [
@@ -3035,7 +3047,8 @@
 ],
 "16298211": [
 "198152301",
-"198904757"
+"198904757",
+"198997536"
 ],
 "16028184": [
 "198100207",
@@ -3174,7 +3187,8 @@
 "198600389",
 "198707630",
 "198810350",
-"198928885"
+"198928885",
+"198998761"
 ],
 "16143416": [
 "198399029"
@@ -3423,7 +3437,8 @@
 ],
 "16066311": [
 "198784911",
-"198962395"
+"198962395",
+"199003126"
 ],
 "19581743": [
 "198574290",
@@ -5415,6 +5430,19 @@
 ],
 "16126210": [
 "198076340"
+],
+"20534730": [
+"199003871",
+"199003798"
+],
+"21210604": [
+"199001962"
+],
+"16528130": [
+"198998974"
+],
+"17565754": [
+"198998951"
 ]
 },
 "referencia": {
@@ -5475,11 +5503,11 @@
 "datum": "2027-01-01"
 },
 "iphone|16|pro|256GB": {
-"median": 679,
-"also": 600,
-"felso": 719,
-"n": 19,
-"datum": "2026-12-21"
+"median": 649,
+"also": 580,
+"felso": 690,
+"n": 10,
+"datum": "2027-01-01"
 },
 "iphone|16|pro|128GB": {
 "median": 622,
@@ -5913,158 +5941,6 @@
 },
 "jeloltek": [
 {
-"termek": "iPhone 16 128GB",
-"cim": "Predam IPhone 16 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198958246/predam-iphone-16-128gb.php",
-"ar": 430,
-"median": 514,
-"n": 22,
-"kedvezmeny": 16,
-"haszon": 84,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [
-"akku 92%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "iPhone 14 128GB",
-"cim": "——-86% Baterka Predam IPhone 14 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198958235/86-baterka-predam-iphone-14-128gb.php",
-"ar": 250,
-"median": 260,
-"n": 17,
-"kedvezmeny": 4,
-"haszon": 10,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [
-"akku 86%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "iPhone 14 128GB",
-"cim": "Apple iPhone 14 fialový 128GB 100% baterka",
-"url": "https://mobil.bazos.sk/inzerat/198955187/apple-iphone-14-fialovy-128gb-100-baterka.php",
-"ar": 280,
-"median": 260,
-"n": 17,
-"kedvezmeny": -8,
-"haszon": -20,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [
-"akku 100%"
-],
-"kereskedo": true,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "iPhone 13 Pro Max 128GB",
-"cim": "Predam iphone13 pro max 128gb",
-"url": "https://mobil.bazos.sk/inzerat/198954056/predam-iphone13-pro-max-128gb.php",
-"ar": 275,
-"median": 340,
-"n": 26,
-"kedvezmeny": 19,
-"haszon": 65,
-"hely": "Dunajská Streda 932 01",
-"datum": "2026-12-30",
-"megj": [
-"akku 81%"
-],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": true,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "iPhone 14 Plus 128GB",
-"cim": "Iphone 14 Plus",
-"url": "https://mobil.bazos.sk/inzerat/198952576/iphone-14-plus.php",
-"ar": 300,
-"median": 300,
-"n": 22,
-"kedvezmeny": 0,
-"haszon": 0,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "AirPods Max",
-"cim": "Predám Apple AirPods Max - broskyňová farba",
-"url": "https://elektro.bazos.sk/inzerat/198006035/predam-apple-airpods-max-broskynova-farba.php",
-"ar": 300,
-"median": 285,
-"n": 46,
-"kedvezmeny": -5,
-"haszon": -15,
-"hely": "Nové Zámky 940 02",
-"datum": "2026-11-29",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "Nintendo Switch",
-"cim": "Nintendo Switch Fortnite Edition + 4 hry + kryt",
-"url": "https://pc.bazos.sk/inzerat/198959533/nintendo-switch-fortnite-edition-4-hry-kryt.php",
-"ar": 210,
-"median": 199,
-"n": 7,
-"kedvezmeny": -6,
-"haszon": -11,
-"hely": "Komárno 946 03",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": false,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
-"termek": "Nintendo Switch",
-"cim": "Nintendo Switch 1",
-"url": "https://pc.bazos.sk/inzerat/198953371/nintendo-switch-1.php",
-"ar": 200,
-"median": 199,
-"n": 7,
-"kedvezmeny": -1,
-"haszon": -1,
-"hely": "Nové Zámky 941 06",
-"datum": "2026-12-30",
-"megj": [],
-"kereskedo": false,
-"gyanus": false,
-"surgos": true,
-"ajanlat": false,
-"mikor": "2026-12-30 20:56"
-},
-{
 "termek": "iPhone 15 Pro 256GB",
 "cim": "Iphone 15 pro 256GB",
 "url": "https://mobil.bazos.sk/inzerat/198962217/iphone-15-pro-256gb.php",
@@ -6389,45 +6265,68 @@
 "surgos": false,
 "ajanlat": false,
 "mikor": "2027-01-01 14:34"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "iPhone 14",
+"url": "https://mobil.bazos.sk/inzerat/199003871/iphone-14.php",
+"ar": 300,
+"median": 260,
+"n": 17,
+"kedvezmeny": -15,
+"haszon": -80,
+"hely": "Dunajská Streda 929 01",
+"datum": "2027-01-01",
+"megj": [
+"akku 77%",
+"gyenge akku"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 21:59"
+},
+{
+"termek": "iPhone 16 Pro 256GB",
+"cim": "iPhone 16 Pro",
+"url": "https://mobil.bazos.sk/inzerat/199003798/iphone-16-pro.php",
+"ar": 415,
+"median": 649,
+"n": 10,
+"kedvezmeny": 36,
+"haszon": 234,
+"hely": "Dunajská Streda 929 01",
+"datum": "2027-01-01",
+"megj": [
+"akku 89%"
+],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": true,
+"mikor": "2027-01-01 21:59"
+},
+{
+"termek": "iPhone 14 128GB",
+"cim": "Apple iPhone 14 128GB Midnight – top stav, komplet balenie",
+"url": "https://mobil.bazos.sk/inzerat/198998951/apple-iphone-14-128gb-midnight-top-stav-komplet-balenie.php",
+"ar": 250,
+"median": 260,
+"n": 17,
+"kedvezmeny": 4,
+"haszon": 10,
+"hely": "Komárno 945 01",
+"datum": "2027-01-01",
+"megj": [],
+"kereskedo": false,
+"gyanus": false,
+"surgos": false,
+"ajanlat": false,
+"mikor": "2027-01-01 21:59"
 }
 ],
 "arazatlan": [
-{
-"termek": "iPhone 12 Pro Max 128GB",
-"cim": "Iphone 12 Pro Max 128 GB",
-"url": "https://mobil.bazos.sk/inzerat/198957550/iphone-12-pro-max-128-gb.php",
-"ar": 229,
-"hely": "Dunajská Streda 930 34",
-"mikor": "2026-12-30 20:56",
-"ok": "kevés összehasonlító hirdetés (4 db)"
-},
-{
-"termek": "iPhone 12 Pro 128GB",
-"cim": "Apple iPhone 12 Product RED 128GB",
-"url": "https://mobil.bazos.sk/inzerat/198957009/apple-iphone-12-product-red-128gb.php",
-"ar": 200,
-"hely": "Nové Zámky 940 02",
-"mikor": "2026-12-30 20:56",
-"ok": "kevés összehasonlító hirdetés (4 db)"
-},
-{
-"termek": "iPhone 12 Pro 128GB",
-"cim": "Apple iPhone 12 Pro 128GB Space Gray",
-"url": "https://mobil.bazos.sk/inzerat/198955353/apple-iphone-12-pro-128gb-space-gray.php",
-"ar": 230,
-"hely": "Nové Zámky 940 02",
-"mikor": "2026-12-30 20:56",
-"ok": "kevés összehasonlító hirdetés (4 db)"
-},
-{
-"termek": "Makita",
-"cim": "Makita",
-"url": "https://stroje.bazos.sk/inzerat/198959316/makita.php",
-"ar": 250,
-"hely": "Galanta 924 01",
-"mikor": "2026-12-30 20:56",
-"ok": "a típus nem derül ki a címből"
-},
 {
 "termek": "iPhone 12 Pro 128GB",
 "cim": "Apple iPhone 12 Pro Space Gray 128GB",
@@ -6526,11 +6425,20 @@
 "hely": "Nitra 952 01",
 "mikor": "2027-01-01 14:34",
 "ok": "a típus nem derül ki a címből"
+},
+{
+"termek": "iPhone 12 Pro 128GB",
+"cim": "Iphone 12 Pro gold-128Gb",
+"url": "https://mobil.bazos.sk/inzerat/198998974/iphone-12-pro-gold-128gb.php",
+"ar": 160,
+"hely": "Komárno 945 01",
+"mikor": "2027-01-01 21:59",
+"ok": "kevés összehasonlító hirdetés (4 db)"
 }
 ],
-"utolso_jelentes": "2026-12-31",
+"utolso_jelentes": "2027-01-01",
 "stat": {
-"futas": 2,
-"uj": 7
+"futas": 0,
+"uj": 0
 }
 }
